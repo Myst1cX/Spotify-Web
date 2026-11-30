@@ -337,7 +337,6 @@
 0.0.0.0 astrsk.net
 0.0.0.0 asttoxa.ru
 0.0.0.0 athena.api.kwalee.com
-0.0.0.0 atom-ds.com
 0.0.0.0 atti.com
 0.0.0.0 audio-ads.spotify.com
 0.0.0.0 audiomob.com
@@ -1006,7 +1005,6 @@
 0.0.0.0 sharethrough.com
 0.0.0.0 sheilaqeb.com
 0.0.0.0 shiyifacaisalzc.com
-0.0.0.0 short.pe
 0.0.0.0 silvermob.com
 0.0.0.0 sitemaji.com
 0.0.0.0 sitescout.com
@@ -1162,7 +1160,6 @@
 0.0.0.0 vod-mplayer.sooplive.com
 0.0.0.0 vserv.mobi
 0.0.0.0 vungle.com
-0.0.0.0 vuwomoby.pro
 0.0.0.0 w-profiling.simplii.com
 0.0.0.0 w14s58toxo.su
 0.0.0.0 w740.newstimes.com
