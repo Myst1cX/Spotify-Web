@@ -20,6 +20,7 @@
 0.0.0.0 abtest.swrve.com
 0.0.0.0 acala-bridge.com
 0.0.0.0 acdn.newshuntads.com
+0.0.0.0 acobt.tech
 0.0.0.0 activity.browser.intl.miui.com
 0.0.0.0 ad-api.ehawk.com
 0.0.0.0 ad-api.maxnapps.com
@@ -29,6 +30,9 @@
 0.0.0.0 ad-creatives-public.commondatastorage.googleapis.com
 0.0.0.0 ad-ettoday.cdn.hinet.net
 0.0.0.0 ad-files.classting.com
+0.0.0.0 ad-host-backup-america.oss-us-west-1.aliyuncs.com
+0.0.0.0 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+0.0.0.0 ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
 0.0.0.0 ad-splash-tracking.hktvmall.com
 0.0.0.0 ad-splash.hktvmall.com
 0.0.0.0 ad-x.co.uk
@@ -444,6 +448,7 @@
 0.0.0.0 chopflexhit.online
 0.0.0.0 ciphercapital.tech
 0.0.0.0 citi.com
+0.0.0.0 cizaa.tech
 0.0.0.0 cl-ad.x-flow.app
 0.0.0.0 clear.wallapop.com
 0.0.0.0 client.midosoo.com
@@ -465,6 +470,7 @@
 0.0.0.0 cmp.telerama.fr
 0.0.0.0 cmshow.gtimg.cn
 0.0.0.0 common.duapps.com
+0.0.0.0 companinons.site
 0.0.0.0 compound-swap.com
 0.0.0.0 comscore.com
 0.0.0.0 config.appjolt.com
@@ -485,6 +491,7 @@
 0.0.0.0 cp.pushwoosh.com
 0.0.0.0 cpactions.com
 0.0.0.0 cpi.abcapiabc.com
+0.0.0.0 cpmmax.site
 0.0.0.0 cpmstar.com
 0.0.0.0 creatrin.site
 0.0.0.0 crispadvertising.com
@@ -503,6 +510,7 @@
 0.0.0.0 ctv-ads.api.leiniao.com
 0.0.0.0 d.kugou.com
 0.0.0.0 d.sourcepoint.capitalfm.com
+0.0.0.0 d10sbd116h2zht.cloudfront.net
 0.0.0.0 d13jhr4vol1304.cloudfront.net
 0.0.0.0 d19f0dp1dh77jq.cloudfront.net
 0.0.0.0 d19xf4taj229i8.cloudfront.net
@@ -531,6 +539,7 @@
 0.0.0.0 deapi.sooplive.com
 0.0.0.0 deappzap.com
 0.0.0.0 debojuagug1sf.cloudfront.net
+0.0.0.0 deepads.ru
 0.0.0.0 descargaloaca.com
 0.0.0.0 dev.appboy.com
 0.0.0.0 dii.bankaust.com.au
@@ -633,6 +642,7 @@
 0.0.0.0 ha-api.pushwoosh.com
 0.0.0.0 hb.rayjump.com
 0.0.0.0 hellay.net
+0.0.0.0 hely.tech
 0.0.0.0 hipercontas.com.br
 0.0.0.0 hitadsmedia.com
 0.0.0.0 hitcashtag.com
@@ -755,6 +765,7 @@
 0.0.0.0 mi.gdt.qq.com
 0.0.0.0 mimicromax.com
 0.0.0.0 mintegral.com
+0.0.0.0 miskyc.tech
 0.0.0.0 mixadvert.com
 0.0.0.0 mmp-api.itpub.cloud
 0.0.0.0 mmp001.scalemonk.com
@@ -843,6 +854,8 @@
 0.0.0.0 offerwall.yandex.net
 0.0.0.0 ogads-pa.clients6.google.com
 0.0.0.0 okean-qoj.com
+0.0.0.0 okvmm.tech
+0.0.0.0 onegg.site
 0.0.0.0 onlineapi.youappi.com
 0.0.0.0 ontontors.com
 0.0.0.0 open.e.kuaishou.cn
@@ -877,6 +890,7 @@
 0.0.0.0 pasta.esfile.duapps.com
 0.0.0.0 pavirobe.run
 0.0.0.0 pavoshare.com
+0.0.0.0 pckqac.tech
 0.0.0.0 perf-events.cloud.unity3d.com
 0.0.0.0 pf.intuit.com
 0.0.0.0 pflexads.com
@@ -986,6 +1000,7 @@
 0.0.0.0 servedby.o2.co.uk
 0.0.0.0 serveraddr.service.kugou.com
 0.0.0.0 service-ad-image-ga.prd.pluto.tv
+0.0.0.0 service-ads-api.tver.jp
 0.0.0.0 sessionm.com
 0.0.0.0 setting.rayjump.com
 0.0.0.0 share.notizie.it
@@ -1017,6 +1032,7 @@
 0.0.0.0 ssp.mediation.trnox.com
 0.0.0.0 ssp.otm-r.com
 0.0.0.0 sspapi-prd.samsungrs.com
+0.0.0.0 stamye.tech
 0.0.0.0 startappservice.com
 0.0.0.0 startup-mobile.ap.yandex-net.ru
 0.0.0.0 startup.mobile.webvisor.com
@@ -1028,6 +1044,7 @@
 0.0.0.0 static.timetreeads.com
 0.0.0.0 stream.spongead.com
 0.0.0.0 strpjmp.com
+0.0.0.0 successwe.site
 0.0.0.0 sugaringsofia2.com
 0.0.0.0 sumatoad.com
 0.0.0.0 supersonicads-a.akamaihd.net
@@ -1086,6 +1103,7 @@
 0.0.0.0 tnkfactory.com
 0.0.0.0 togothermany.com
 0.0.0.0 tonefuse.com
+0.0.0.0 topnotchs.tech
 0.0.0.0 toponadss.com
 0.0.0.0 tpbid.com
 0.0.0.0 tr.acobt.tech
@@ -1097,6 +1115,7 @@
 0.0.0.0 traktum.com
 0.0.0.0 trc.taboola.com
 0.0.0.0 trcklks.com
+0.0.0.0 trk.appleads.ru
 0.0.0.0 trk.glispa.com
 0.0.0.0 ts166.net
 0.0.0.0 tubemogul.com
